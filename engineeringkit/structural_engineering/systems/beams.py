@@ -444,12 +444,12 @@ def superpose_beam_results(*results):
     slopes = [r.slope for r in results]
     return BeamResult(
         first.x,
-        sum(r.shear for r in results),
-        sum(r.moment for r in results),
-        sum(r.deflection for r in results),
+        np.sum([r.shear for r in results], axis=0),
+        np.sum([r.moment for r in results], axis=0),
+        np.sum([r.deflection for r in results], axis=0),
         tuple(float(v) for v in np.sum([r.reactions for r in results], axis=0)),
         tuple(float(v) for v in np.sum([r.support_moments for r in results], axis=0).reshape(-1)),
-        None if any(s is None for s in slopes) else sum(slopes),
+        None if any(s is None for s in slopes) else np.sum(slopes, axis=0),
     )
 
 
