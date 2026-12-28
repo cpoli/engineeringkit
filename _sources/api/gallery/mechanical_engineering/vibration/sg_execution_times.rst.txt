@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:03.349** total execution time for 6 files **from api/gallery/mechanical_engineering/vibration**:
+**00:05.178** total execution time for 6 files **from api/gallery/mechanical_engineering/vibration**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_vibration_plot_04_rayleigh_forced_vibration.py` (``plot_04_rayleigh_forced_vibration.py``)
-     - 00:01.255
+     - 00:02.072
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_vibration_plot_05_bernoulli_normal_modes.py` (``plot_05_bernoulli_normal_modes.py``)
-     - 00:00.734
+     - 00:01.202
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_vibration_plot_01_rayleigh_free_vibration.py` (``plot_01_rayleigh_free_vibration.py``)
-     - 00:00.522
+     - 00:00.776
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_vibration_plot_02_frahm_absorber.py` (``plot_02_frahm_absorber.py``)
-     - 00:00.457
+     - 00:00.602
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_vibration_plot_03_holzer_torsional.py` (``plot_03_holzer_torsional.py``)
-     - 00:00.269
+     - 00:00.368
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_vibration_plot_06_dunkerley_whirling_shaft.py` (``plot_06_dunkerley_whirling_shaft.py``)
-     - 00:00.112
+     - 00:00.157
      - 0.0

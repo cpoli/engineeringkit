@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.729** total execution time for 6 files **from api/gallery/communications/information**:
+**00:02.538** total execution time for 6 files **from api/gallery/communications/information**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_communications_information_plot_02_hartley_law.py` (``plot_02_hartley_law.py``)
-     - 00:00.468
+     - 00:00.692
      - 0.0
    * - :ref:`sphx_glr_api_gallery_communications_information_plot_04_shannon_hartley_capacity.py` (``plot_04_shannon_hartley_capacity.py``)
-     - 00:00.315
+     - 00:00.461
      - 0.0
    * - :ref:`sphx_glr_api_gallery_communications_information_plot_05_nyquist_raised_cosine.py` (``plot_05_nyquist_raised_cosine.py``)
-     - 00:00.276
+     - 00:00.417
      - 0.0
    * - :ref:`sphx_glr_api_gallery_communications_information_plot_03_shannon_entropy.py` (``plot_03_shannon_entropy.py``)
-     - 00:00.261
+     - 00:00.359
      - 0.0
    * - :ref:`sphx_glr_api_gallery_communications_information_plot_06_huffman_code.py` (``plot_06_huffman_code.py``)
-     - 00:00.233
+     - 00:00.358
      - 0.0
    * - :ref:`sphx_glr_api_gallery_communications_information_plot_01_nyquist_signalling_rate.py` (``plot_01_nyquist_signalling_rate.py``)
-     - 00:00.176
+     - 00:00.250
      - 0.0

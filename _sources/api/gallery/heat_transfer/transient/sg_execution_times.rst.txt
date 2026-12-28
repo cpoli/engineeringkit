@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.059** total execution time for 3 files **from api/gallery/heat_transfer/transient**:
+**00:01.467** total execution time for 3 files **from api/gallery/heat_transfer/transient**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_heat_transfer_transient_plot_01_biot_number.py` (``plot_01_biot_number.py``)
-     - 00:00.516
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_transient_plot_03_heisler_charts.py` (``plot_03_heisler_charts.py``)
-     - 00:00.391
+     - 00:00.653
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_heat_transfer_transient_plot_01_biot_number.py` (``plot_01_biot_number.py``)
+     - 00:00.601
      - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_transient_plot_02_kelvin_age_of_earth.py` (``plot_02_kelvin_age_of_earth.py``)
-     - 00:00.152
+     - 00:00.213
      - 0.0
