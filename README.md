@@ -1,17 +1,83 @@
 # engineeringkit
 
-[![PyPI version](https://badgen.net/pypi/v/engineeringkit)](https://pypi.org/project/engineeringkit/) [![Python versions](https://badgen.net/pypi/python/engineeringkit)](https://pypi.org/project/engineeringkit/) [![License](https://img.shields.io/github/license/cpoli/engineeringkit)](https://github.com/cpoli/engineeringkit/blob/main/LICENSE) [![CI](https://github.com/cpoli/engineeringkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cpoli/engineeringkit/actions/workflows/ci.yml) [![Docs](https://badgen.net/badge/docs/cpoli.github.io%2Fengineeringkit/blue)](https://cpoli.github.io/engineeringkit/) [![Ruff](https://badgen.net/badge/code%20style/ruff/purple)](https://github.com/astral-sh/ruff) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23795071.svg)](https://doi.org/10.5281/zenodo.23795071)
+| | |
+|:--|:-:|
+| Package | [![PyPI version](https://badgen.net/pypi/v/engineeringkit)](https://pypi.org/project/engineeringkit/) [![Python versions](https://badgen.net/pypi/python/engineeringkit)](https://pypi.org/project/engineeringkit/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23795071.svg)](https://doi.org/10.5281/zenodo.23795071) |
+| Quality | [![License](https://img.shields.io/github/license/cpoli/engineeringkit)](https://github.com/cpoli/engineeringkit/blob/main/LICENSE) [![CI](https://github.com/cpoli/engineeringkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cpoli/engineeringkit/actions/workflows/ci.yml) [![Coverage](https://badgen.net/badge/coverage/100%25/green)](#coverage) |
+| Documentation | [![Docs](https://badgen.net/badge/docs/cpoli.github.io%2Fengineeringkit/blue)](https://cpoli.github.io/engineeringkit/) |
+| Code style | [![Ruff](https://badgen.net/badge/code%20style/ruff/purple)](https://github.com/astral-sh/ruff) |
+| Downloads | [![Downloads](https://static.pepy.tech/badge/engineeringkit)](https://pepy.tech/project/engineeringkit) [![Downloads/Month](https://static.pepy.tech/badge/engineeringkit/month)](https://pepy.tech/project/engineeringkit) |
+| Community | [![GitHub Stars](https://img.shields.io/github/stars/cpoli/engineeringkit)](https://github.com/cpoli/engineeringkit) [![GitHub Forks](https://img.shields.io/github/forks/cpoli/engineeringkit)](https://github.com/cpoli/engineeringkit) [![Contributors](https://img.shields.io/github/contributors/cpoli/engineeringkit)](https://github.com/cpoli/engineeringkit/graphs/contributors) [![Last Commit](https://img.shields.io/github/last-commit/cpoli/engineeringkit/main)](https://github.com/cpoli/engineeringkit/commits/main) |
+| Try it online | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cpoli/engineeringkit/blob/main/notebooks/quickstart.ipynb) [![JupyterLite](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://cpoli.github.io/engineeringkit/lite/lab/) |
 
 **Engineering concepts made computable → inspectable → visualizable → understandable.**
-
-EngineeringKit is an educational scientific-Python toolkit following the design philosophy of MathematicsKit: explicit intermediate results, NumPy/SciPy for mature numerics, and hand-written formulas/algorithms where seeing the mechanics is the lesson. SI units are used by public APIs.
+engineeringkit is a Python toolkit for learning and teaching engineering:
+structures and machines, thermodynamics, fluids and heat transfer,
+aerodynamics, circuits, signals, control, communications, materials and
+reliability. Every solver returns an inspectable result with `.summary()`
+and `.plot()`, every public function takes and returns plain SI numbers,
+and each domain's docs walk through the field's breakthroughs in historical
+order, more than 300 of them in all, each linked to a gallery example that
+reproduces it.
 
 ![Panel-method streamlines over a NACA 2412, two chaotic double pendulums released 0.001 rad apart, and the Van der Pol limit cycle computed with EngineeringKit](https://raw.githubusercontent.com/cpoli/engineeringkit/main/docs/source/_static/images/readme_hero.png)
 
+- **For students:** solve a beam, tune a PID loop, read a friction factor
+  off the Moody diagram, and draw an Otto cycle, in a few lines each.
+- **For instructors:** 12 domains, one consistent API, over 300 gallery
+  examples (each downloadable as a notebook or runnable in the browser),
+  exercise sets with worked solutions, and cross-domain tutorials.
+- **Honest about its limits:** every domain validates its inputs and has a
+  model guide stating its assumptions;
+  [Limitations](https://cpoli.github.io/engineeringkit/limitations.html) lists what
+  is still open. This is teaching software, not a design or certification
+  tool.
+
 ## Install
+
 ```bash
-pip install engineeringkit
+pip install engineeringkit   # Python 3.10+
 ```
+
+The only runtime dependencies are NumPy, SciPy and Matplotlib. Then
+`import engineeringkit as ek`. For development: `pip install -e ".[dev]"` (see
+[CONTRIBUTING.md](CONTRIBUTING.md)).
+
+## Quick start
+
+```python
+from scipy import signal
+import engineeringkit as ek
+
+# A 5 m steel beam with a 10 kN load at midspan
+beam = ek.structural_engineering.SimplySupportedBeam(5.0, 200e9, 8e-6)
+print(beam.solve_point_load(10_000).summary())  # max moment 12500 N m, deflection 16.3 mm
+
+# Turbulent water in a 50 mm pipe
+Re = ek.fluid_engineering.reynolds_number(998, 2, 0.05, 1.002e-3)
+print(ek.fluid_engineering.colebrook_friction_factor(Re, 1e-4))  # 0.0185
+
+# An Otto cycle with compression ratio 10
+print(ek.thermodynamics.OttoCycle(10).summary())  # efficiency 0.602
+
+# A PID loop around a second-order plant
+plant = signal.TransferFunction([1], [1, 2, 1])
+ek.control_systems.PID(3, 1, 0.2).simulate(plant).plot()
+```
+
+Numerical methods show their work the same way:
+
+```python
+import numpy as np
+from engineeringkit.integrators import integrate_ode
+
+result = integrate_ode(lambda t, y: -y, [1.0], np.linspace(0, 2, 101), "rk4")
+print(result.summary())  # method, samples, evaluations, final_state
+```
+
+The [quickstart notebook](https://github.com/cpoli/engineeringkit/blob/main/notebooks/quickstart.ipynb)
+tours six domains in a few minutes. Open it in Colab using the badge above,
+or in the browser with JupyterLite.
 
 ## Subpackages
 
@@ -65,107 +131,112 @@ Domain subpackages, each with runnable examples linked below:
 
   ![An ideal Rankine cycle on the steam dome, a dual-cycle p-v diagram, and air-standard cycle efficiencies](https://raw.githubusercontent.com/cpoli/engineeringkit/main/docs/source/_static/images/readme_thermodynamics.png)
 
-## Beam
-```python
-from engineeringkit.structural_engineering import SimplySupportedBeam
+Shared infrastructure, used across the subpackages above rather than
+standalone toolkits:
 
-beam = SimplySupportedBeam(5.0, 200e9, 8e-6)
-r = beam.solve_point_load(10_000)
-print(r.summary())
-r.plot()
-```
+- `engineeringkit.integrators` -- shared ODE integrators with inspectable results.
+- `engineeringkit.units` -- explicit SI conversion; nothing is converted implicitly.
+- `engineeringkit.constants` -- engineering constants in SI units (standard
+  gravity and atmosphere, the gas constant, ...).
+- `engineeringkit.visualizers` -- solver-independent plotting and animation helpers.
 
-## PID
-```python
-from scipy import signal
-from engineeringkit.control_systems import PID
+## Learn
 
-plant = signal.TransferFunction([1], [1, 2, 1])
-r = PID(3, 1, 0.2).simulate(plant)
-r.plot()
-```
+- [Tutorials](https://cpoli.github.io/engineeringkit/tutorials/index.html): one
+  problem through several domains -- a beam from load to fatigue life, a
+  feedback loop in the time and frequency domains, a power plant from cycle
+  to cooling tower, and a radio link from antenna to bit errors.
+- [Exercises](https://cpoli.github.io/engineeringkit/exercises/index.html): one set
+  per domain, with worked solutions run by every documentation build and
+  checked by the test suite.
+- [History](https://cpoli.github.io/engineeringkit/history/index.html): each domain's
+  breakthroughs, from Stevin's hydrostatic paradox (1586) onward, each with its own
+  gallery example.
+- [Validation](https://cpoli.github.io/engineeringkit/validation.html): the analytical
+  values, conservation balances and benchmarks every domain is tested
+  against, and how to rerun them.
 
-## RLC
-```python
-from engineeringkit.electrical_engineering import SeriesRLC
+## Design
 
-r = SeriesRLC(10, 0.1, 100e-6).step_response()
-r.plot()
-```
+engineeringkit calls NumPy/SciPy for mature numerics (linear algebra, root
+finding, ODE solvers, filter design, statistics) and hand-writes a formula
+or algorithm where seeing its mechanics is the lesson. Public APIs take and
+return plain numbers and arrays in SI units, with no unit-carrying types;
+every public function validates its own inputs, and each docstring states
+the unit of every argument and return value. Solver outputs are frozen
+dataclasses with `.summary()` (scalar diagnostics) and `.plot()`.
 
-## Thermodynamics
-```python
-from engineeringkit.thermodynamics import OttoCycle
+## Test
 
-print(OttoCycle(10).summary())
-```
-
-## Pipe flow
-```python
-from engineeringkit.fluid_engineering import reynolds_number, colebrook_friction_factor
-
-Re = reynolds_number(998, 2, 0.05, 1.002e-3)
-f = colebrook_friction_factor(Re, 1e-4)
-```
-
-## Scope and checks
-
-Every domain has physical input validation, SI units in the public API, a
-model guide in `docs/source/guides/` with its assumptions, and tests
-against analytical values, conservation balances and benchmarks.
-[Validation](https://cpoli.github.io/engineeringkit/validation.html) lists
-that evidence and how to rerun the checks, and
-[Limitations](https://cpoli.github.io/engineeringkit/limitations.html)
-lists what is still open.
-
-Documentation: <https://cpoli.github.io/engineeringkit/>. To cite
-engineeringkit, use `CITATION.cff` (GitHub's "Cite this repository").
-
-## Inspect a numerical method
-
-```python
-import numpy as np
-from engineeringkit.integrators import integrate_ode
-
-result = integrate_ode(lambda t, y: -y, [1.0], np.linspace(0, 2, 101), "rk4")
-print(result.summary())
-fig, ax = result.plot(["normalized state"])
-```
-
-## Verify locally
+Tests live alongside each subpackage, at `engineeringkit/<name>/tests/`, with
+cross-domain contracts in `engineeringkit/tests/`.
 
 ```bash
-python -m pip install -e '.[dev]'
-MPLBACKEND=Agg python -m pytest
-python -m ruff check .
-python -m ruff format --check .
-make -C docs html
+MPLBACKEND=Agg python -m pytest                                   # everything
+MPLBACKEND=Agg python -m pytest engineeringkit/heat_transfer/tests   # a single subpackage
+python -m ruff check . && python -m ruff format --check .
+python -m mypy
 python -m build
 ```
 
-## Coverage requirement
+All of these run in CI on every PR (`.github/workflows/ci.yml`) across
+Python 3.10-3.14. Pytest treats every warning as an error. See
+[CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
 
-Run the suite with production statement and branch coverage:
+### Coverage
 
 ```bash
 MPLBACKEND=Agg python -m pytest --cov=engineeringkit --cov-report=term-missing
 ```
 
-The report enforces 100% statement and branch coverage: every statement runs,
-and every `if` and loop is seen taking each way out. Test modules are excluded
-from the coverage denominator; all production modules, private validation
-helpers, constants, units, plotting and integration code are included. No
-production code is marked with coverage-ignore pragmas. Coverage measures
-execution, not scientific correctness.
+1786 tests, with 100% statement and branch coverage enforced: every
+statement runs, and every `if` and loop is seen taking each way out. Test
+modules are excluded from the denominator; all production modules,
+including validation helpers, constants, units, plotting and integration
+code, are included, and no production code carries a coverage-ignore
+pragma. Coverage measures execution, not scientific correctness.
 
-## Documentation navigation
+## Docs
 
-Documentation now follows MathematicsKit's domain-first architecture: Subpackages,
-History, Examples and API. Each domain hub links all three learning paths; grouped
-cards and cross-links are generated from one registry in `docs/source/conf.py`.
-Executed galleries come from `examples/<domain>/`, and detailed SI/assumption
-guides remain linked from the galleries and domain hubs. See `docs/README.md`.
+Built docs are hosted at <https://cpoli.github.io/engineeringkit/>, served from the
+`gh-pages` branch. To build locally:
 
-The MathematicsKit-style Sphinx navigation connects twelve domain hubs to
-History, Examples and API pages. History pages explain key equations and limits;
-24 plotted gallery scripts include twelve explicit benchmark demonstrations.
+```bash
+pip install -e ".[docs]"
+make -C docs html
+```
+
+The build executes every gallery script in `examples/<domain>/` and treats
+warnings as errors. Each domain hub links its history, examples, API and
+model guide; see `docs/README.md` for the map. The subpackage figures in
+this README are regenerated with
+`python docs/make_readme_subpackage_figures.py`.
+
+## Related toolkits
+
+engineeringkit belongs to a family of Python toolkits for learning and teaching,
+built the same way:
+
+- [blockchainkit](https://github.com/cpoli/blockchainkit) -- cryptography, consensus and blockchain systems
+- [chemistrykit](https://github.com/cpoli/chemistrykit) -- computational chemistry
+- [earthsciencekit](https://github.com/cpoli/earthsciencekit) -- Earth-system science
+- [financialkit](https://github.com/cpoli/financialkit) -- quantitative finance
+- [mathematicskit](https://github.com/cpoli/mathematicskit) -- computational mathematics
+- [physicskit](https://github.com/cpoli/physicskit) -- computational physics
+- [tbkit](https://github.com/cpoli/tbkit) -- tight-binding models, band topology and quantum transport
+
+## Citation
+
+If you use engineeringkit in your research, please cite it; see
+[CITATION.cff](CITATION.cff). Each release is archived on Zenodo with its own
+DOI; version 0.2.0 is
+[10.5281/zenodo.23795071](https://doi.org/10.5281/zenodo.23795071).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Please note that this project
+follows the [Contributor Covenant](CODE_OF_CONDUCT.md).
+
+## License
+
+MIT -- see [LICENSE](LICENSE).
