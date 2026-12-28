@@ -221,7 +221,10 @@ linkcheck_ignore = [
 ]
 linkcheck_anchors = False
 linkcheck_timeout = 30
-linkcheck_retries = 3
+# Sphinx retries only "broken" links, so without this a single timeout fails
+# the build on the first attempt.
+linkcheck_report_timeouts_as_broken = True
+linkcheck_retries = 5
 linkcheck_rate_limit_timeout = 120
 
 # The JupyterLite hook above makes sphinx_gallery_conf unpicklable, which only
