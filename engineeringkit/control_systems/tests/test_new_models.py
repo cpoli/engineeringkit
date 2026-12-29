@@ -233,7 +233,8 @@ def test_nichols_closed_loop_matches_direct_evaluation():
     L = 10 ** (np.array([-6.0, 0.0, 3.0]) / 20) * np.exp(1j * np.radians([-200.0, -120.0, -150.0]))
     m, p = c.nichols_closed_loop(20 * np.log10(np.abs(L)), np.degrees(np.angle(L)))
     T = L / (1 + L)
-    np.testing.assert_allclose(m, 20 * np.log10(np.abs(T))) and np.testing.assert_allclose(p, np.degrees(np.angle(T)))
+    np.testing.assert_allclose(m, 20 * np.log10(np.abs(T)), atol=1e-10)
+    np.testing.assert_allclose(p, np.degrees(np.angle(T)), atol=1e-10)
     assert c.nichols_closed_loop(0.0, -180.0)[0] > 300  # the critical point
     with pytest.raises(ValueError):
         c.nichols_closed_loop(np.nan, 0.0)
