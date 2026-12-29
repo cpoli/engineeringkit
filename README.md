@@ -180,7 +180,9 @@ python -m build
 ```
 
 All of these run in CI on every PR (`.github/workflows/ci.yml`) across
-Python 3.10-3.14. Pytest treats every warning as an error. See
+Python 3.10-3.14. On Linux, a PR runs only the tests that its changes
+affect (`docs/affected_tests.py`); every test runs nightly and before a
+release, on macOS too. Pytest treats every warning as an error. See
 [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
 
 ### Coverage

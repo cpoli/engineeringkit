@@ -5,6 +5,7 @@ build/
 dist/
 .venv/
 .pytest_cache/
+.affected/
 .mypy_cache/
 .ruff_cache/
 .coverage
