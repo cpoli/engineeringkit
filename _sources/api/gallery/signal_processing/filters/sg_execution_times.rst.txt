@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:02.927** total execution time for 10 files **from api/gallery/signal_processing/filters**:
+**00:03.828** total execution time for 10 files **from api/gallery/signal_processing/filters**:
 
 .. container::
 
@@ -33,32 +33,32 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_04_widrow_hoff_lms.py` (``plot_04_widrow_hoff_lms.py``)
-     - 00:00.576
+     - 00:00.808
      - 0.0
    * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_06_second_order_sections.py` (``plot_06_second_order_sections.py``)
-     - 00:00.388
+     - 00:00.484
      - 0.0
    * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_02_hurewicz_z_transform.py` (``plot_02_hurewicz_z_transform.py``)
-     - 00:00.353
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_07_chebyshev_equiripple.py` (``plot_07_chebyshev_equiripple.py``)
-     - 00:00.323
+     - 00:00.462
      - 0.0
    * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_03_wiener_filter.py` (``plot_03_wiener_filter.py``)
-     - 00:00.282
+     - 00:00.354
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_05_kaiser_fir.py` (``plot_05_kaiser_fir.py``)
-     - 00:00.235
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_01_butterworth.py` (``plot_01_butterworth.py``)
-     - 00:00.229
+   * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_07_chebyshev_equiripple.py` (``plot_07_chebyshev_equiripple.py``)
+     - 00:00.336
      - 0.0
    * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_08_cauer_elliptic.py` (``plot_08_cauer_elliptic.py``)
-     - 00:00.222
+     - 00:00.328
      - 0.0
    * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_09_golden_kaiser_bilinear.py` (``plot_09_golden_kaiser_bilinear.py``)
-     - 00:00.185
+     - 00:00.318
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_01_butterworth.py` (``plot_01_butterworth.py``)
+     - 00:00.306
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_05_kaiser_fir.py` (``plot_05_kaiser_fir.py``)
+     - 00:00.271
      - 0.0
    * - :ref:`sphx_glr_api_gallery_signal_processing_filters_plot_10_parks_mcclellan.py` (``plot_10_parks_mcclellan.py``)
-     - 00:00.135
+     - 00:00.160
      - 0.0

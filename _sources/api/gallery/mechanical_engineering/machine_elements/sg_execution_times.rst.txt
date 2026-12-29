@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.465** total execution time for 6 files **from api/gallery/mechanical_engineering/machine_elements**:
+**00:02.171** total execution time for 6 files **from api/gallery/mechanical_engineering/machine_elements**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_machine_elements_plot_04_lundberg_palmgren_l10.py` (``plot_04_lundberg_palmgren_l10.py``)
-     - 00:00.492
+     - 00:00.773
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_machine_elements_plot_03_reynolds_sommerfeld_lubrication.py` (``plot_03_reynolds_sommerfeld_lubrication.py``)
-     - 00:00.371
+     - 00:00.590
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_machine_elements_plot_05_rotscher_joint_diagram.py` (``plot_05_rotscher_joint_diagram.py``)
-     - 00:00.214
+     - 00:00.287
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_machine_elements_plot_02_petroff_bearing.py` (``plot_02_petroff_bearing.py``)
-     - 00:00.152
+     - 00:00.205
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_machine_elements_plot_01_coulomb_power_screw.py` (``plot_01_coulomb_power_screw.py``)
-     - 00:00.143
+     - 00:00.189
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_machine_elements_plot_06_wahl_spring_factor.py` (``plot_06_wahl_spring_factor.py``)
-     - 00:00.093
+     - 00:00.127
      - 0.0

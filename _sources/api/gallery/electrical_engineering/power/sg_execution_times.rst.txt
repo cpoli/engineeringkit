@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:02.325** total execution time for 6 files **from api/gallery/electrical_engineering/power**:
+**00:03.303** total execution time for 6 files **from api/gallery/electrical_engineering/power**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_electrical_engineering_power_plot_05_swing_equation_equal_area.py` (``plot_05_swing_equation_equal_area.py``)
-     - 00:00.759
+     - 00:01.157
      - 0.0
    * - :ref:`sphx_glr_api_gallery_electrical_engineering_power_plot_04_ward_hale_load_flow.py` (``plot_04_ward_hale_load_flow.py``)
-     - 00:00.429
+     - 00:00.627
      - 0.0
    * - :ref:`sphx_glr_api_gallery_electrical_engineering_power_plot_02_fortescue_symmetrical_components.py` (``plot_02_fortescue_symmetrical_components.py``)
-     - 00:00.414
+     - 00:00.573
      - 0.0
    * - :ref:`sphx_glr_api_gallery_electrical_engineering_power_plot_03_budeanu_reactive_power.py` (``plot_03_budeanu_reactive_power.py``)
-     - 00:00.292
+     - 00:00.390
      - 0.0
    * - :ref:`sphx_glr_api_gallery_electrical_engineering_power_plot_01_tesla_three_phase.py` (``plot_01_tesla_three_phase.py``)
-     - 00:00.245
+     - 00:00.312
      - 0.0
    * - :ref:`sphx_glr_api_gallery_electrical_engineering_power_plot_06_tinney_hart_newton_load_flow.py` (``plot_06_tinney_hart_newton_load_flow.py``)
-     - 00:00.187
+     - 00:00.244
      - 0.0

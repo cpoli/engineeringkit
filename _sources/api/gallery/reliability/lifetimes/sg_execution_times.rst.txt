@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.381** total execution time for 6 files **from api/gallery/reliability/lifetimes**:
+**00:01.763** total execution time for 6 files **from api/gallery/reliability/lifetimes**:
 
 .. container::
 
@@ -33,20 +33,20 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_reliability_lifetimes_plot_04_epstein_sobel_life_testing.py` (``plot_04_epstein_sobel_life_testing.py``)
-     - 00:00.349
+     - 00:00.498
      - 0.0
    * - :ref:`sphx_glr_api_gallery_reliability_lifetimes_plot_03_weibull_distribution.py` (``plot_03_weibull_distribution.py``)
-     - 00:00.306
+     - 00:00.421
      - 0.0
    * - :ref:`sphx_glr_api_gallery_reliability_lifetimes_plot_02_poisson_failures.py` (``plot_02_poisson_failures.py``)
-     - 00:00.291
+     - 00:00.325
      - 0.0
    * - :ref:`sphx_glr_api_gallery_reliability_lifetimes_plot_01_halley_life_table.py` (``plot_01_halley_life_table.py``)
-     - 00:00.198
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_reliability_lifetimes_plot_05_kaplan_meier.py` (``plot_05_kaplan_meier.py``)
-     - 00:00.125
+     - 00:00.238
      - 0.0
    * - :ref:`sphx_glr_api_gallery_reliability_lifetimes_plot_06_mcalister_lognormal.py` (``plot_06_mcalister_lognormal.py``)
-     - 00:00.112
+     - 00:00.144
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_reliability_lifetimes_plot_05_kaplan_meier.py` (``plot_05_kaplan_meier.py``)
+     - 00:00.137
      - 0.0
