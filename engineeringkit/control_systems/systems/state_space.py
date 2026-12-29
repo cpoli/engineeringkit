@@ -193,7 +193,7 @@ def _place(A, B, desired_poles):
     ctrb = np.hstack([np.linalg.matrix_power(A, k) @ B for k in range(n)])
     if np.linalg.matrix_rank(ctrb) < n:
         raise ValueError("the pair is not controllable, so its poles cannot all be placed")
-    phi = sum(c * np.linalg.matrix_power(A, n - k) for k, c in enumerate(coeffs.real))
+    phi = sum((c * np.linalg.matrix_power(A, n - k) for k, c in enumerate(coeffs.real)), start=np.zeros((n, n)))
     return np.linalg.solve(ctrb.T, np.eye(n)[-1])[None, :] @ phi
 
 
