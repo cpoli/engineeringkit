@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.599** total execution time for 4 files **from api/gallery/aerodynamics/airfoils**:
+**00:00.716** total execution time for 4 files **from api/gallery/aerodynamics/airfoils**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_aerodynamics_airfoils_plot_03_hess_smith_panel_method.py` (``plot_03_hess_smith_panel_method.py``)
-     - 00:00.510
+     - 00:00.219
      - 0.0
    * - :ref:`sphx_glr_api_gallery_aerodynamics_airfoils_plot_01_naca_four_digit_sections.py` (``plot_01_naca_four_digit_sections.py``)
-     - 00:00.433
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_aerodynamics_airfoils_plot_04_thin_airfoil_pitching_moment.py` (``plot_04_thin_airfoil_pitching_moment.py``)
-     - 00:00.330
+     - 00:00.202
      - 0.0
    * - :ref:`sphx_glr_api_gallery_aerodynamics_airfoils_plot_02_thin_airfoil_theory.py` (``plot_02_thin_airfoil_theory.py``)
-     - 00:00.327
+     - 00:00.159
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_aerodynamics_airfoils_plot_04_thin_airfoil_pitching_moment.py` (``plot_04_thin_airfoil_pitching_moment.py``)
+     - 00:00.135
      - 0.0

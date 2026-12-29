@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.650** total execution time for 3 files **from api/gallery/mechanical_engineering/transmission**:
+**00:00.332** total execution time for 3 files **from api/gallery/mechanical_engineering/transmission**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_transmission_plot_03_lewis_gear_tooth.py` (``plot_03_lewis_gear_tooth.py``)
-     - 00:00.285
+     - 00:00.159
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_transmission_plot_02_capstan_equation.py` (``plot_02_capstan_equation.py``)
-     - 00:00.229
+     - 00:00.114
      - 0.0
    * - :ref:`sphx_glr_api_gallery_mechanical_engineering_transmission_plot_01_euler_involute_gear.py` (``plot_01_euler_involute_gear.py``)
-     - 00:00.136
+     - 00:00.059
      - 0.0

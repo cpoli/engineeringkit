@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.221** total execution time for 4 files **from api/gallery/structural_engineering/stability**:
+**00:00.562** total execution time for 4 files **from api/gallery/structural_engineering/stability**:
 
 .. container::
 
@@ -32,15 +32,15 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
+   * - :ref:`sphx_glr_api_gallery_structural_engineering_stability_plot_02_engesser_tangent_modulus.py` (``plot_02_engesser_tangent_modulus.py``)
+     - 00:00.189
+     - 0.0
    * - :ref:`sphx_glr_api_gallery_structural_engineering_stability_plot_03_young_secant_formula.py` (``plot_03_young_secant_formula.py``)
-     - 00:00.418
+     - 00:00.159
      - 0.0
    * - :ref:`sphx_glr_api_gallery_structural_engineering_stability_plot_01_euler_buckling.py` (``plot_01_euler_buckling.py``)
-     - 00:00.356
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_structural_engineering_stability_plot_02_engesser_tangent_modulus.py` (``plot_02_engesser_tangent_modulus.py``)
-     - 00:00.302
+     - 00:00.143
      - 0.0
    * - :ref:`sphx_glr_api_gallery_structural_engineering_stability_plot_04_johnson_parabola.py` (``plot_04_johnson_parabola.py``)
-     - 00:00.145
+     - 00:00.072
      - 0.0

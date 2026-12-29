@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.999** total execution time for 3 files **from api/gallery/thermodynamics/refrigeration**:
+**00:00.686** total execution time for 3 files **from api/gallery/thermodynamics/refrigeration**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_thermodynamics_refrigeration_plot_01_perkins_vapor_compression.py` (``plot_01_perkins_vapor_compression.py``)
-     - 00:01.022
+     - 00:00.275
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_refrigeration_plot_03_perkins_r134a_cycle.py` (``plot_03_perkins_r134a_cycle.py``)
-     - 00:00.775
+     - 00:00.257
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_refrigeration_plot_02_kelvin_heat_pump.py` (``plot_02_kelvin_heat_pump.py``)
-     - 00:00.201
+     - 00:00.154
      - 0.0

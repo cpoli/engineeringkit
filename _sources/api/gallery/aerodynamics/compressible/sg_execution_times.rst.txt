@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:03.324** total execution time for 10 files **from api/gallery/aerodynamics/compressible**:
+**00:01.351** total execution time for 10 files **from api/gallery/aerodynamics/compressible**:
 
 .. container::
 
@@ -33,32 +33,32 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_06_de_laval_nozzle.py` (``plot_06_de_laval_nozzle.py``)
-     - 00:00.669
+     - 00:00.230
      - 0.0
    * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_05_rankine_hugoniot_normal_shock.py` (``plot_05_rankine_hugoniot_normal_shock.py``)
-     - 00:00.414
+     - 00:00.172
      - 0.0
    * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_08_prandtl_meyer_expansion.py` (``plot_08_prandtl_meyer_expansion.py``)
-     - 00:00.403
+     - 00:00.163
      - 0.0
    * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_01_laplace_speed_of_sound.py` (``plot_01_laplace_speed_of_sound.py``)
-     - 00:00.349
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_09_fanno_flow.py` (``plot_09_fanno_flow.py``)
-     - 00:00.338
+     - 00:00.146
      - 0.0
    * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_03_saint_venant_stagnation.py` (``plot_03_saint_venant_stagnation.py``)
-     - 00:00.304
+     - 00:00.144
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_09_fanno_flow.py` (``plot_09_fanno_flow.py``)
+     - 00:00.115
      - 0.0
    * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_07_meyer_oblique_shock.py` (``plot_07_meyer_oblique_shock.py``)
-     - 00:00.272
+     - 00:00.115
      - 0.0
    * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_04_prandtl_glauert.py` (``plot_04_prandtl_glauert.py``)
-     - 00:00.235
+     - 00:00.112
      - 0.0
    * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_10_rayleigh_flow.py` (``plot_10_rayleigh_flow.py``)
-     - 00:00.176
+     - 00:00.082
      - 0.0
    * - :ref:`sphx_glr_api_gallery_aerodynamics_compressible_plot_02_mach_cone.py` (``plot_02_mach_cone.py``)
-     - 00:00.163
+     - 00:00.073
      - 0.0
