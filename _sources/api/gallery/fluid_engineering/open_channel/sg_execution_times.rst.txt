@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.225** total execution time for 3 files **from api/gallery/fluid_engineering/open_channel**:
+**00:00.345** total execution time for 3 files **from api/gallery/fluid_engineering/open_channel**:
 
 .. container::
 
@@ -32,12 +32,12 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_fluid_engineering_open_channel_plot_03_bakhmeteff_specific_energy.py` (``plot_03_bakhmeteff_specific_energy.py``)
-     - 00:00.092
+   * - :ref:`sphx_glr_api_gallery_fluid_engineering_open_channel_plot_02_belanger_hydraulic_jump.py` (``plot_02_belanger_hydraulic_jump.py``)
+     - 00:00.135
      - 0.0
    * - :ref:`sphx_glr_api_gallery_fluid_engineering_open_channel_plot_01_manning_formula.py` (``plot_01_manning_formula.py``)
-     - 00:00.076
+     - 00:00.120
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_fluid_engineering_open_channel_plot_02_belanger_hydraulic_jump.py` (``plot_02_belanger_hydraulic_jump.py``)
-     - 00:00.057
+   * - :ref:`sphx_glr_api_gallery_fluid_engineering_open_channel_plot_03_bakhmeteff_specific_energy.py` (``plot_03_bakhmeteff_specific_energy.py``)
+     - 00:00.089
      - 0.0

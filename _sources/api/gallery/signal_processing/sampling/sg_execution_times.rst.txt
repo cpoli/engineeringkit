@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.598** total execution time for 3 files **from api/gallery/signal_processing/sampling**:
+**00:00.884** total execution time for 3 files **from api/gallery/signal_processing/sampling**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_signal_processing_sampling_plot_02_shannon_sampling.py` (``plot_02_shannon_sampling.py``)
-     - 00:00.251
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_signal_processing_sampling_plot_03_schafer_rabiner_interpolation.py` (``plot_03_schafer_rabiner_interpolation.py``)
-     - 00:00.201
+     - 00:00.358
      - 0.0
    * - :ref:`sphx_glr_api_gallery_signal_processing_sampling_plot_01_bennett_quantization.py` (``plot_01_bennett_quantization.py``)
-     - 00:00.146
+     - 00:00.344
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_signal_processing_sampling_plot_03_schafer_rabiner_interpolation.py` (``plot_03_schafer_rabiner_interpolation.py``)
+     - 00:00.183
      - 0.0

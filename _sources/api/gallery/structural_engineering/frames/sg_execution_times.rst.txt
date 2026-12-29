@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.510** total execution time for 3 files **from api/gallery/structural_engineering/frames**:
+**00:00.738** total execution time for 3 files **from api/gallery/structural_engineering/frames**:
 
 .. container::
 
@@ -33,11 +33,11 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_structural_engineering_frames_plot_02_planar_frame.py` (``plot_02_planar_frame.py``)
-     - 00:00.222
+     - 00:00.377
      - 0.0
    * - :ref:`sphx_glr_api_gallery_structural_engineering_frames_plot_01_hardy_cross_moment_distribution.py` (``plot_01_hardy_cross_moment_distribution.py``)
-     - 00:00.186
+     - 00:00.265
      - 0.0
    * - :ref:`sphx_glr_api_gallery_structural_engineering_frames_plot_03_maney_slope_deflection.py` (``plot_03_maney_slope_deflection.py``)
-     - 00:00.102
+     - 00:00.096
      - 0.0

@@ -101,7 +101,7 @@ with the Darcy friction factor :math:`f`.
     M1 = 2.0: L* = 0.762 m, Mach after 0.999 L* = 1.016
     M1 = 3.0: L* = 1.305 m, Mach after 0.999 L* = 1.021
 
-    <matplotlib.legend.Legend object at 0x7f2ff86d72f0>
+    <matplotlib.legend.Legend object at 0x7f51b4e6d820>
 
 
 
@@ -143,7 +143,7 @@ maximum, where friction can do no more, is at :math:`M = 1`.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.151 seconds)
+   **Total running time of the script:** (0 minutes 0.179 seconds)
 
 
 .. _sphx_glr_download_api_gallery_aerodynamics_compressible_plot_09_fanno_flow.py:

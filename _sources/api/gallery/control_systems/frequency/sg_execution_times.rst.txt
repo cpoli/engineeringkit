@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.888** total execution time for 4 files **from api/gallery/control_systems/frequency**:
+**00:01.394** total execution time for 4 files **from api/gallery/control_systems/frequency**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_control_systems_frequency_plot_03_bode_sensitivity_integral.py` (``plot_03_bode_sensitivity_integral.py``)
-     - 00:00.288
+     - 00:00.464
      - 0.0
    * - :ref:`sphx_glr_api_gallery_control_systems_frequency_plot_02_bode_stability_margins.py` (``plot_02_bode_stability_margins.py``)
-     - 00:00.256
+     - 00:00.421
      - 0.0
    * - :ref:`sphx_glr_api_gallery_control_systems_frequency_plot_01_nyquist_stability_criterion.py` (``plot_01_nyquist_stability_criterion.py``)
-     - 00:00.188
+     - 00:00.265
      - 0.0
    * - :ref:`sphx_glr_api_gallery_control_systems_frequency_plot_04_nichols_chart.py` (``plot_04_nichols_chart.py``)
-     - 00:00.156
+     - 00:00.243
      - 0.0

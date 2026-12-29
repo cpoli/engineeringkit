@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.647** total execution time for 10 files **from api/gallery/thermodynamics/cycles**:
+**00:02.699** total execution time for 10 files **from api/gallery/thermodynamics/cycles**:
 
 .. container::
 
@@ -32,33 +32,33 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_08_rankine_reheat_regeneration.py` (``plot_08_rankine_reheat_regeneration.py``)
-     - 00:00.344
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_02_rankine_cycle.py` (``plot_02_rankine_cycle.py``)
-     - 00:00.326
+     - 00:00.597
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_10_diesel_dual_cycle.py` (``plot_10_diesel_dual_cycle.py``)
-     - 00:00.147
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_04_otto_cycle.py` (``plot_04_otto_cycle.py``)
-     - 00:00.146
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_07_stirling_regenerator.py` (``plot_07_stirling_regenerator.py``)
-     - 00:00.132
+   * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_08_rankine_reheat_regeneration.py` (``plot_08_rankine_reheat_regeneration.py``)
+     - 00:00.539
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_09_brayton_regeneration_intercooling.py` (``plot_09_brayton_regeneration_intercooling.py``)
-     - 00:00.129
+     - 00:00.294
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_04_otto_cycle.py` (``plot_04_otto_cycle.py``)
+     - 00:00.231
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_10_diesel_dual_cycle.py` (``plot_10_diesel_dual_cycle.py``)
+     - 00:00.217
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_07_stirling_regenerator.py` (``plot_07_stirling_regenerator.py``)
+     - 00:00.216
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_05_diesel_cycle.py` (``plot_05_diesel_cycle.py``)
-     - 00:00.124
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_06_curzon_ahlborn.py` (``plot_06_curzon_ahlborn.py``)
-     - 00:00.109
+     - 00:00.182
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_01_carnot_efficiency.py` (``plot_01_carnot_efficiency.py``)
-     - 00:00.099
+     - 00:00.149
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_03_brayton_cycle.py` (``plot_03_brayton_cycle.py``)
-     - 00:00.090
+     - 00:00.138
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_thermodynamics_cycles_plot_06_curzon_ahlborn.py` (``plot_06_curzon_ahlborn.py``)
+     - 00:00.136
      - 0.0
