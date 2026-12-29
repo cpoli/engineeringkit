@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.456** total execution time for 10 files **from api/gallery/thermodynamics/properties**:
+**00:01.571** total execution time for 10 files **from api/gallery/thermodynamics/properties**:
 
 .. container::
 
@@ -33,32 +33,32 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_06_iapws_if97.py` (``plot_06_iapws_if97.py``)
-     - 00:00.399
+     - 00:00.431
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_02_clausius_clapeyron.py` (``plot_02_clausius_clapeyron.py``)
-     - 00:00.207
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_10_iapws_if97_region5.py` (``plot_10_iapws_if97_region5.py``)
-     - 00:00.134
+     - 00:00.215
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_05_antoine_equation.py` (``plot_05_antoine_equation.py``)
-     - 00:00.126
+     - 00:00.151
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_03_joule_thomson.py` (``plot_03_joule_thomson.py``)
-     - 00:00.114
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_01_clapeyron_ideal_gas.py` (``plot_01_clapeyron_ideal_gas.py``)
-     - 00:00.110
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_04_van_der_waals.py` (``plot_04_van_der_waals.py``)
-     - 00:00.105
+   * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_10_iapws_if97_region5.py` (``plot_10_iapws_if97_region5.py``)
+     - 00:00.131
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_09_peng_robinson.py` (``plot_09_peng_robinson.py``)
-     - 00:00.103
+     - 00:00.123
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_03_joule_thomson.py` (``plot_03_joule_thomson.py``)
+     - 00:00.122
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_01_clapeyron_ideal_gas.py` (``plot_01_clapeyron_ideal_gas.py``)
+     - 00:00.122
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_04_van_der_waals.py` (``plot_04_van_der_waals.py``)
+     - 00:00.111
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_07_dalton_partial_pressures.py` (``plot_07_dalton_partial_pressures.py``)
-     - 00:00.086
+     - 00:00.083
      - 0.0
    * - :ref:`sphx_glr_api_gallery_thermodynamics_properties_plot_08_pitzer_acentric_factor.py` (``plot_08_pitzer_acentric_factor.py``)
-     - 00:00.073
+     - 00:00.083
      - 0.0

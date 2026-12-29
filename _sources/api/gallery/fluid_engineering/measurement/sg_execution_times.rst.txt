@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.387** total execution time for 4 files **from api/gallery/fluid_engineering/measurement**:
+**00:00.388** total execution time for 4 files **from api/gallery/fluid_engineering/measurement**:
 
 .. container::
 
@@ -33,14 +33,14 @@ Computation times
      - Time
      - Mem (MB)
    * - :ref:`sphx_glr_api_gallery_fluid_engineering_measurement_plot_04_thomson_v_notch_weir.py` (``plot_04_thomson_v_notch_weir.py``)
-     - 00:00.141
+     - 00:00.133
      - 0.0
    * - :ref:`sphx_glr_api_gallery_fluid_engineering_measurement_plot_03_torricelli_efflux.py` (``plot_03_torricelli_efflux.py``)
-     - 00:00.110
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_fluid_engineering_measurement_plot_02_venturi_meter.py` (``plot_02_venturi_meter.py``)
-     - 00:00.069
+     - 00:00.115
      - 0.0
    * - :ref:`sphx_glr_api_gallery_fluid_engineering_measurement_plot_01_pitot_tube.py` (``plot_01_pitot_tube.py``)
-     - 00:00.067
+     - 00:00.073
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_fluid_engineering_measurement_plot_02_venturi_meter.py` (``plot_02_venturi_meter.py``)
+     - 00:00.068
      - 0.0

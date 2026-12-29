@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.701** total execution time for 4 files **from api/gallery/heat_transfer/phase_change**:
+**00:00.696** total execution time for 4 files **from api/gallery/heat_transfer/phase_change**:
 
 .. container::
 
@@ -32,15 +32,15 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_heat_transfer_phase_change_plot_03_nukiyama_boiling_curve.py` (``plot_03_nukiyama_boiling_curve.py``)
-     - 00:00.188
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_phase_change_plot_04_rohsenow_nucleate_boiling.py` (``plot_04_rohsenow_nucleate_boiling.py``)
-     - 00:00.186
+     - 00:00.189
      - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_phase_change_plot_01_stefan_problem.py` (``plot_01_stefan_problem.py``)
-     - 00:00.173
+     - 00:00.178
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_heat_transfer_phase_change_plot_03_nukiyama_boiling_curve.py` (``plot_03_nukiyama_boiling_curve.py``)
+     - 00:00.169
      - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_phase_change_plot_02_nusselt_condensation.py` (``plot_02_nusselt_condensation.py``)
-     - 00:00.153
+     - 00:00.161
      - 0.0

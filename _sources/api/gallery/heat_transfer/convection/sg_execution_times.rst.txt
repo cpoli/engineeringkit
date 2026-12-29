@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:01.645** total execution time for 8 files **from api/gallery/heat_transfer/convection**:
+**00:01.766** total execution time for 8 files **from api/gallery/heat_transfer/convection**:
 
 .. container::
 
@@ -32,27 +32,27 @@ Computation times
    * - Example
      - Time
      - Mem (MB)
-   * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_04_graetz_tube_flow.py` (``plot_04_graetz_tube_flow.py``)
-     - 00:00.391
-     - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_05_pohlhausen_flat_plate.py` (``plot_05_pohlhausen_flat_plate.py``)
-     - 00:00.345
+     - 00:00.421
      - 0.0
-   * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_01_newton_cooling.py` (``plot_01_newton_cooling.py``)
-     - 00:00.199
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_08_churchill_bernstein_cylinder.py` (``plot_08_churchill_bernstein_cylinder.py``)
-     - 00:00.169
+   * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_04_graetz_tube_flow.py` (``plot_04_graetz_tube_flow.py``)
+     - 00:00.404
      - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_03_churchill_chu.py` (``plot_03_churchill_chu.py``)
-     - 00:00.164
+     - 00:00.195
      - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_02_dittus_boelter.py` (``plot_02_dittus_boelter.py``)
-     - 00:00.163
+     - 00:00.175
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_08_churchill_bernstein_cylinder.py` (``plot_08_churchill_bernstein_cylinder.py``)
+     - 00:00.173
+     - 0.0
+   * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_01_newton_cooling.py` (``plot_01_newton_cooling.py``)
+     - 00:00.164
      - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_06_chilton_colburn_analogy.py` (``plot_06_chilton_colburn_analogy.py``)
-     - 00:00.118
+     - 00:00.152
      - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_convection_plot_07_zukauskas_tube_banks.py` (``plot_07_zukauskas_tube_banks.py``)
-     - 00:00.095
+     - 00:00.080
      - 0.0

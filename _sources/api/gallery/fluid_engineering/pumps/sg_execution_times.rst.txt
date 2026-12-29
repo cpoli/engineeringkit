@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**00:00.117** total execution time for 2 files **from api/gallery/fluid_engineering/pumps**:
+**00:00.123** total execution time for 2 files **from api/gallery/fluid_engineering/pumps**:
 
 .. container::
 
@@ -36,5 +36,5 @@ Computation times
      - 00:00.062
      - 0.0
    * - :ref:`sphx_glr_api_gallery_fluid_engineering_pumps_plot_01_thoma_cavitation.py` (``plot_01_thoma_cavitation.py``)
-     - 00:00.055
+     - 00:00.060
      - 0.0
