@@ -5,6 +5,9 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+sys.path.insert(1, str(Path(__file__).resolve().parents[1]))
+import gallery_cache  # docs/gallery_cache.py
+
 from engineeringkit import __version__
 
 project = "engineeringkit"
@@ -173,6 +176,9 @@ sphinx_gallery_conf = {
     "filename_pattern": r"/plot_",
     "download_all_examples": True,
     "within_subsection_order": "FileNameSortKey",
+    # Records what each example runs, so that only a change to it reruns the example.
+    "reset_modules": ("matplotlib", "seaborn", "gallery_cache.trace"),
+    "reset_modules_order": "both",
     "backreferences_dir": "gen_modules/backreferences",
     "doc_module": ("engineeringkit",),
     "abort_on_example_error": True,
@@ -246,8 +252,11 @@ def _generate_domain_docs(app):
 
     def write(relative, text):
         target = generated / relative
+        # An unchanged file keeps its modification time, or Sphinx rebuilds every page using it.
+        if target.exists() and target.read_text(encoding="utf-8") == text:
+            return
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(text)
+        target.write_text(text, encoding="utf-8")
 
     write("vars.rst", f".. |num_subpackages| replace:: {len(SUBPACKAGES)}\n")
     targets = {
@@ -304,5 +313,9 @@ def _homepage_at_site_root(app, pagename, templatename, context, doctree):
 
 def setup(app):
     app.connect("builder-inited", _generate_domain_docs)
+    # Before sphinx-gallery (priority 500) decides which examples to skip.
+    app.connect("builder-inited", gallery_cache.refresh, priority=100)
+    app.connect("env-get-outdated", gallery_cache.refresh_figures)
+    app.connect("build-finished", gallery_cache.save_mtimes)
     # After the theme and sphinxext-opengraph have set their own URLs.
     app.connect("html-page-context", _homepage_at_site_root, priority=900)

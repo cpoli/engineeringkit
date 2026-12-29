@@ -1,6 +1,8 @@
-# Minimal makefile for Sphinx documentation
+# Minimal makefile for Sphinx documentation. Only the new examples, and those
+# whose code changed, are executed (see gallery_cache.py). To run them all
+# again, delete source/api/gallery first.
 
-SPHINXOPTS    ?= -E -W --keep-going
+SPHINXOPTS    ?= -W --keep-going
 # Prefer the project's .venv, which has the docs extra (joblib included),
 # over whatever sphinx-build is first on PATH.
 SPHINXBUILD   ?= $(if $(wildcard ../.venv/bin/sphinx-build),../.venv/bin/sphinx-build,sphinx-build)

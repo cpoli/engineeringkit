@@ -91,7 +91,8 @@ Each domain's history page, `docs/source/history/<domain>_breakthroughs.rst`, li
 breakthroughs (`1638 -- Galileo's Cantilever`), each with a `.. minigallery::` link to its own gallery example(s).
 Executed galleries live in `examples/<domain>/<topic>/plot_NN_<breakthrough>.py`, one or more scripts per
 breakthrough, with a `README.rst` header for the domain and for each topic subsection; Sphinx-Gallery executes
-them into `docs/source/api/gallery/<domain>/` during the doc build, so example code must actually run. Each
+them into `docs/source/api/gallery/<domain>/` during the doc build, so example code must actually run. Only new
+examples, and those whose code changed, run again (`docs/gallery_cache.py`). Each
 script is titled after its breakthrough and ends in a check (an `assert`) of the result it illustrates.
 `engineeringkit/tests/test_history_conventions.py` enforces the 15-breakthrough minimum and that every
 `plot_*.py` is linked from exactly one breakthrough. The "Builds on" links in `docs/source/exercises/<domain>.rst`

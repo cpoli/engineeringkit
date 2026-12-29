@@ -6,7 +6,7 @@ if "%SPHINXBUILD%" == "" (
 	set SPHINXBUILD=sphinx-build
 )
 if "%SPHINXOPTS%" == "" (
-	set SPHINXOPTS=-E -W --keep-going
+	set SPHINXOPTS=-W --keep-going
 )
 if "%MPLBACKEND%" == "" (
 	set MPLBACKEND=Agg

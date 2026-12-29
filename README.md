@@ -206,9 +206,9 @@ pip install -e ".[docs]"
 make -C docs html
 ```
 
-The build executes every gallery script in `examples/<domain>/` and treats
-warnings as errors. Each domain hub links its history, examples, API and
-model guide; see `docs/README.md` for the map. The subpackage figures in
+The build executes the gallery scripts in `examples/<domain>/` that are new or
+whose code changed since the last build, and treats warnings as errors. Each
+domain hub links its history, examples, API and model guide; see `docs/README.md` for the map. The subpackage figures in
 this README are regenerated with
 `python docs/make_readme_subpackage_figures.py`.
 
