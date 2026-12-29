@@ -189,7 +189,7 @@ Python 3.10-3.14. Pytest treats every warning as an error. See
 MPLBACKEND=Agg python -m pytest --cov=engineeringkit --cov-report=term-missing
 ```
 
-1786 tests, with 100% statement and branch coverage enforced: every
+1878 tests, with 100% statement and branch coverage enforced: every
 statement runs, and every `if` and loop is seen taking each way out. Test
 modules are excluded from the denominator; all production modules,
 including validation helpers, constants, units, plotting and integration
