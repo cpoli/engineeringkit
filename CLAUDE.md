@@ -23,12 +23,12 @@ Plus shared infrastructure: `_validation.py` (input checks), `units/` (explicit 
 python -m pip install -e '.[dev]'
 
 # tests (MPLBACKEND=Agg avoids GUI backend issues/hangs from matplotlib)
-MPLBACKEND=Agg python -m pytest
+MPLBACKEND=Agg python -m pytest -n auto --dist worksteal
 MPLBACKEND=Agg python -m pytest engineeringkit/structural_engineering/tests/test_structural.py
 MPLBACKEND=Agg python -m pytest engineeringkit/structural_engineering/tests/test_structural.py -k test_name
 
 # coverage (CI enforces fail_under=100 on production statements)
-MPLBACKEND=Agg python -m pytest --cov=engineeringkit --cov-report=term-missing
+MPLBACKEND=Agg python -m pytest -n auto --dist worksteal --cov=engineeringkit --cov-report=term-missing
 
 # lint / format / types
 python -m ruff check .

@@ -172,7 +172,7 @@ Tests live alongside each subpackage, at `engineeringkit/<name>/tests/`, with
 cross-domain contracts in `engineeringkit/tests/`.
 
 ```bash
-MPLBACKEND=Agg python -m pytest                                   # everything
+MPLBACKEND=Agg python -m pytest -n auto --dist worksteal          # everything
 MPLBACKEND=Agg python -m pytest engineeringkit/heat_transfer/tests   # a single subpackage
 python -m ruff check . && python -m ruff format --check .
 python -m mypy
@@ -186,7 +186,7 @@ Python 3.10-3.14. Pytest treats every warning as an error. See
 ### Coverage
 
 ```bash
-MPLBACKEND=Agg python -m pytest --cov=engineeringkit --cov-report=term-missing
+MPLBACKEND=Agg python -m pytest -n auto --dist worksteal --cov=engineeringkit --cov-report=term-missing
 ```
 
 1878 tests, with 100% statement and branch coverage enforced: every

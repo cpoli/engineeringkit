@@ -34,7 +34,11 @@ jobs:
         os: [ubuntu-latest, macos-latest, windows-latest]
         python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
     # Set here, not inline in `run`: Windows runs steps in PowerShell.
+    # One BLAS thread per pytest-xdist worker, or the workers compete for the cores.
     env:
+      OMP_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
       MPLBACKEND: Agg
     steps:
       - uses: actions/checkout@v7
@@ -45,9 +49,10 @@ jobs:
           cache: pip
       - run: pip install -e ".[test]"
       # fail_under = 100 in pyproject.toml makes the coverage report blocking.
-      - run: pytest -q --cov=engineeringkit --cov-report=term-missing
+      # Coverage is measured once, on 3.14, where tracing is cheapest.
+      - run: pytest -q -n auto --dist worksteal ${{ matrix.os == 'ubuntu-latest' && matrix.python-version == '3.14' && '--cov=engineeringkit --cov-report=term-missing' || '' }}
       - name: Coverage summary
-        if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.12'
+        if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.14'
         run: |
           echo "## Coverage" >> "$GITHUB_STEP_SUMMARY"
           coverage report --format=markdown >> "$GITHUB_STEP_SUMMARY"
@@ -61,7 +66,11 @@ jobs:
     # would reject.
     name: Test minimum dependencies (py3.10)
     runs-on: ubuntu-latest
+    # One BLAS thread per pytest-xdist worker, or the workers compete for the cores.
     env:
+      OMP_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+      MKL_NUM_THREADS: 1
       MPLBACKEND: Agg
     steps:
       - uses: actions/checkout@v7
@@ -74,7 +83,7 @@ jobs:
           "numpy==1.24.*" "scipy==1.10.*" "matplotlib==3.6.*"
           "pyparsing==3.0.*"
       - run: pip list
-      - run: pytest -q
+      - run: pytest -q -n auto --dist worksteal
 
   typecheck:
     name: Type check (mypy)
