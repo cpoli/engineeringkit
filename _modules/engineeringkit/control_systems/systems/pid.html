@@ -679,8 +679,9 @@
 
 <span class="sd">    Examples</span>
 <span class="sd">    --------</span>
-<span class="sd">    &gt;&gt;&gt; ziegler_nichols(8.0, 4.0)</span>
-<span class="sd">    PID(kp=4.8, ki=2.4, kd=2.4)</span>
+<span class="sd">    &gt;&gt;&gt; pid = ziegler_nichols(8.0, 4.0)</span>
+<span class="sd">    &gt;&gt;&gt; float(pid.kp), float(pid.ki), float(pid.kd)</span>
+<span class="sd">    (4.8, 2.4, 2.4)</span>
 <span class="sd">    """</span>
     <span class="n">_positive</span><span class="p">(</span><span class="n">ku</span><span class="o">=</span><span class="n">ku</span><span class="p">,</span> <span class="n">tu</span><span class="o">=</span><span class="n">tu</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">controller</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">_ZN_RULES</span><span class="p">:</span>

@@ -639,7 +639,7 @@
 <span class="sd">    --------</span>
 <span class="sd">    &gt;&gt;&gt; b, a = chebyshev2_lowpass(4, 40.0, 150.0, 1000.0)</span>
 <span class="sd">    &gt;&gt;&gt; f, H = frequency_response(b, a, worN=[0.0, 150.0], fs=1000.0)</span>
-<span class="sd">    &gt;&gt;&gt; np.round(20 * np.log10(np.abs(H)), 6).tolist()</span>
+<span class="sd">    &gt;&gt;&gt; (np.round(20 * np.log10(np.abs(H)), 6) + 0.0).tolist()</span>
 <span class="sd">    [0.0, -40.0]</span>
 <span class="sd">    """</span>
     <span class="n">_positive</span><span class="p">(</span><span class="n">attenuation_db</span><span class="o">=</span><span class="n">attenuation_db</span><span class="p">)</span>

@@ -2781,7 +2781,7 @@ numbers with no dimensional metadata; see <a class="reference internal" href="..
 organisms from unreliable components,” in <em>Automata Studies</em> (Princeton,
 1956) 43-98.</p>
 <p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">parallel_reliability</span><span class="p">(</span><span class="mf">0.9</span><span class="p">,</span> <span class="mf">0.8</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">parallel_reliability</span><span class="p">(</span><span class="mf">0.9</span><span class="p">,</span> <span class="mf">0.8</span><span class="p">)),</span> <span class="mi">2</span><span class="p">)</span>
 <span class="go">0.98</span>
 </pre></div>
 </div>
@@ -2814,7 +2814,7 @@ overflow. Inputs are raw SI numbers with no dimensional metadata; see
 <p>S.-D. Poisson, <em>Recherches sur la probabilité des jugements en matière
 criminelle et en matière civile</em> (Paris, Bachelier, 1837).</p>
 <p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">poisson_failures_probability</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">),</span> <span class="mi">4</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">poisson_failures_probability</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">)),</span> <span class="mi">4</span><span class="p">)</span>
 <span class="go">0.3679</span>
 </pre></div>
 </div>
@@ -3082,7 +3082,7 @@ electronic safety-related systems</em> (1998; 2nd ed. 2010), Annex B.</p>
 <p>Inputs are raw SI numbers with no dimensional metadata; see
 <a class="reference internal" href="../guides/reliability.html"><span class="doc">Reliability: distributions, independence and rate units</span></a>.</p>
 <p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="n">series_reliability</span><span class="p">(</span><span class="mf">0.9</span><span class="p">,</span> <span class="mf">0.8</span><span class="p">),</span> <span class="mi">2</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">series_reliability</span><span class="p">(</span><span class="mf">0.9</span><span class="p">,</span> <span class="mf">0.8</span><span class="p">)),</span> <span class="mi">2</span><span class="p">)</span>
 <span class="go">0.72</span>
 </pre></div>
 </div>

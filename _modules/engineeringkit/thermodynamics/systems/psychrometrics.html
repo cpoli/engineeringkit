@@ -684,7 +684,7 @@
 <span class="sd">    Examples</span>
 <span class="sd">    --------</span>
 <span class="sd">    &gt;&gt;&gt; T3, w3 = adiabatic_mixing(1.0, 305.15, 0.015, 3.0, 287.15, 0.006)</span>
-<span class="sd">    &gt;&gt;&gt; round(T3 - 273.15, 2), round(w3, 5)</span>
+<span class="sd">    &gt;&gt;&gt; round(float(T3) - 273.15, 2), round(float(w3), 5)</span>
 <span class="sd">    (18.55, 0.00825)</span>
 <span class="sd">    """</span>
     <span class="n">_nonnegative</span><span class="p">(</span><span class="n">m_a1</span><span class="o">=</span><span class="n">m_a1</span><span class="p">,</span> <span class="n">m_a2</span><span class="o">=</span><span class="n">m_a2</span><span class="p">,</span> <span class="n">w1</span><span class="o">=</span><span class="n">w1</span><span class="p">,</span> <span class="n">w2</span><span class="o">=</span><span class="n">w2</span><span class="p">)</span>
@@ -730,7 +730,7 @@
 <span class="sd">    Examples</span>
 <span class="sd">    --------</span>
 <span class="sd">    &gt;&gt;&gt; w2, q, water = cooling_coil(303.15, 0.8, 287.15)</span>
-<span class="sd">    &gt;&gt;&gt; round(w2, 5), round(q / 1e3, 1), round(water, 5)</span>
+<span class="sd">    &gt;&gt;&gt; round(float(w2), 5), round(float(q) / 1e3, 1), round(float(water), 5)</span>
 <span class="sd">    (0.00997, 45.3, 0.0116)</span>
 <span class="sd">    """</span>
     <span class="n">_finite</span><span class="p">(</span><span class="n">T_in</span><span class="o">=</span><span class="n">T_in</span><span class="p">,</span> <span class="n">phi_in</span><span class="o">=</span><span class="n">phi_in</span><span class="p">,</span> <span class="n">T_out</span><span class="o">=</span><span class="n">T_out</span><span class="p">)</span>
@@ -787,7 +787,7 @@
 <span class="sd">    Examples</span>
 <span class="sd">    --------</span>
 <span class="sd">    &gt;&gt;&gt; m_air, makeup = cooling_tower(100.0, 308.15, 295.15, 293.15, 0.6, 303.15)</span>
-<span class="sd">    &gt;&gt;&gt; round(m_air, 1), round(makeup, 2)</span>
+<span class="sd">    &gt;&gt;&gt; round(float(m_air), 1), round(float(makeup), 2)</span>
 <span class="sd">    (97.6, 1.8)</span>
 <span class="sd">    """</span>
     <span class="n">_positive</span><span class="p">(</span><span class="n">m_water</span><span class="o">=</span><span class="n">m_water</span><span class="p">)</span>

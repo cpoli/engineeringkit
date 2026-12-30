@@ -2836,7 +2836,8 @@ open-circuit voltage and the short-circuit current.</p>
 <p>L. Thévenin, “Extension de la loi d’Ohm aux circuits électromoteurs
 complexes,” <em>Annales Télégraphiques</em> 10 (1883) 222-224.</p>
 <p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">thevenin_from_source</span><span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">vth</span><span class="p">,</span> <span class="n">rth</span> <span class="o">=</span> <span class="n">thevenin_from_source</span><span class="p">(</span><span class="mi">9</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">vth</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">rth</span><span class="p">)</span>
 <span class="go">(9.0, 2.0)</span>
 </pre></div>
 </div>

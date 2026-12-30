@@ -2361,7 +2361,7 @@ constant.</p></li>
 <p>W. R. Evans, “Graphical analysis of control systems,” <em>Trans. AIEE</em> 67
 (1948) 547-551.</p>
 <p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">sort</span><span class="p">(</span><span class="n">root_locus</span><span class="p">([</span><span class="mi">1</span><span class="p">],</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mf">0.25</span><span class="p">])[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">real</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">sort</span><span class="p">(</span><span class="n">root_locus</span><span class="p">([</span><span class="mi">1</span><span class="p">],</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span> <span class="p">[</span><span class="mf">0.25</span><span class="p">])[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">real</span><span class="p">),</span> <span class="mi">6</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
 <span class="go">[-1.5, -1.5]</span>
 </pre></div>
 </div>
@@ -2975,8 +2975,9 @@ point; they give large overshoot on many plants. See
 <p>J. G. Ziegler and N. B. Nichols, “Optimum settings for automatic
 controllers,” <em>Trans. ASME</em> 64 (1942) 759-768.</p>
 <p class="rubric">Examples</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">ziegler_nichols</span><span class="p">(</span><span class="mf">8.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">)</span>
-<span class="go">PID(kp=4.8, ki=2.4, kd=2.4)</span>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pid</span> <span class="o">=</span> <span class="n">ziegler_nichols</span><span class="p">(</span><span class="mf">8.0</span><span class="p">,</span> <span class="mf">4.0</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="n">pid</span><span class="o">.</span><span class="n">kp</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">pid</span><span class="o">.</span><span class="n">ki</span><span class="p">),</span> <span class="nb">float</span><span class="p">(</span><span class="n">pid</span><span class="o">.</span><span class="n">kd</span><span class="p">)</span>
+<span class="go">(4.8, 2.4, 2.4)</span>
 </pre></div>
 </div>
 </dd></dl>

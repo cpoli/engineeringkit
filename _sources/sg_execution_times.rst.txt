@@ -6,7 +6,7 @@
 
 Computation times
 =================
-**02:24.484** total execution time for 327 files **from all galleries**:
+**02:24.529** total execution time for 327 files **from all galleries**:
 
 .. container::
 
@@ -284,6 +284,9 @@ Computation times
    * - :ref:`sphx_glr_api_gallery_communications_detection_plot_03_north_matched_filter.py` (``../../examples/communications/detection/plot_03_north_matched_filter.py``)
      - 00:00.432
      - 0.0
+   * - :ref:`sphx_glr_api_gallery_reliability_maintenance_plot_02_markov_availability.py` (``../../examples/reliability/maintenance/plot_02_markov_availability.py``)
+     - 00:00.432
+     - 0.0
    * - :ref:`sphx_glr_api_gallery_communications_information_plot_03_shannon_entropy.py` (``../../examples/communications/information/plot_03_shannon_entropy.py``)
      - 00:00.431
      - 0.0
@@ -355,9 +358,6 @@ Computation times
      - 0.0
    * - :ref:`sphx_glr_api_gallery_communications_information_plot_04_shannon_hartley_capacity.py` (``../../examples/communications/information/plot_04_shannon_hartley_capacity.py``)
      - 00:00.388
-     - 0.0
-   * - :ref:`sphx_glr_api_gallery_reliability_maintenance_plot_02_markov_availability.py` (``../../examples/reliability/maintenance/plot_02_markov_availability.py``)
-     - 00:00.386
      - 0.0
    * - :ref:`sphx_glr_api_gallery_heat_transfer_radiation_plot_01_kirchhoff_emissivity.py` (``../../examples/heat_transfer/radiation/plot_01_kirchhoff_emissivity.py``)
      - 00:00.382
