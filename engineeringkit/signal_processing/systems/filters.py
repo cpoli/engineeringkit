@@ -229,7 +229,7 @@ def chebyshev2_lowpass(order, attenuation_db, cutoff, fs, output="ba"):
     --------
     >>> b, a = chebyshev2_lowpass(4, 40.0, 150.0, 1000.0)
     >>> f, H = frequency_response(b, a, worN=[0.0, 150.0], fs=1000.0)
-    >>> np.round(20 * np.log10(np.abs(H)), 6).tolist()
+    >>> (np.round(20 * np.log10(np.abs(H)), 6) + 0.0).tolist()
     [0.0, -40.0]
     """
     _positive(attenuation_db=attenuation_db)

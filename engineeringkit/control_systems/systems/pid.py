@@ -263,8 +263,9 @@ def ziegler_nichols(ku, tu, controller="PID"):
 
     Examples
     --------
-    >>> ziegler_nichols(8.0, 4.0)
-    PID(kp=4.8, ki=2.4, kd=2.4)
+    >>> pid = ziegler_nichols(8.0, 4.0)
+    >>> float(pid.kp), float(pid.ki), float(pid.kd)
+    (4.8, 2.4, 2.4)
     """
     _positive(ku=ku, tu=tu)
     if controller not in _ZN_RULES:

@@ -78,7 +78,7 @@ def wiener_filter(x, d, n_taps):
     Examples
     --------
     >>> x = np.array([1.0, -1.0, 2.0, 0.5, -1.5, 1.0])
-    >>> np.round(wiener_filter(x, 3 * x, 2), 12).tolist()
+    >>> (np.round(wiener_filter(x, 3 * x, 2), 12) + 0.0).tolist()
     [3.0, 0.0]
     """
     x, d = _pair(x, d, n_taps)

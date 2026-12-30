@@ -224,6 +224,10 @@ def test_markov_availability_matches_the_generator_solution():
     np.testing.assert_allclose(r.markov_availability(t, lam, mu), p[:, 0])
     assert np.isclose(r.markov_availability(1e9, lam, mu), r.availability(1 / lam, 1 / mu))
     np.testing.assert_allclose(r.markov_state_probabilities(Q, [0.5, 0.5], 0.0), [0.5, 0.5])
+    # Long after settling: nan with SciPy 1.10 before the 2x2 case was avoided.
+    np.testing.assert_allclose(r.markov_state_probabilities(Q, [1, 0], 1e6), [mu / (lam + mu), lam / (lam + mu)])
+    ring = [[-1, 1, 0], [0, -1, 1], [1, 0, -1]]
+    np.testing.assert_allclose(r.markov_state_probabilities(ring, [1, 0, 0], 1e3), [1 / 3] * 3)
     with pytest.raises(ValueError):
         r.markov_availability(1.0, 0.0, 0.0)
 

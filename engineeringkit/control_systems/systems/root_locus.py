@@ -42,7 +42,7 @@ def root_locus(num, den, gains):
 
     Examples
     --------
-    >>> np.sort(root_locus([1], [1, 3, 2], [0.25])[0].real).tolist()
+    >>> np.round(np.sort(root_locus([1], [1, 3, 2], [0.25])[0].real), 6).tolist()
     [-1.5, -1.5]
     """
     num, den = np.asarray(num, float), np.asarray(den, float)

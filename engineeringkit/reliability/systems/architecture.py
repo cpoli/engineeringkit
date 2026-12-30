@@ -60,7 +60,7 @@ def series_reliability(*r):
 
     Examples
     --------
-    >>> round(series_reliability(0.9, 0.8), 2)
+    >>> round(float(series_reliability(0.9, 0.8)), 2)
     0.72
     """
     parts = np.broadcast_arrays(*(np.asarray(x) for x in r))
@@ -94,7 +94,7 @@ def parallel_reliability(*r):
 
     Examples
     --------
-    >>> round(parallel_reliability(0.9, 0.8), 2)
+    >>> round(float(parallel_reliability(0.9, 0.8)), 2)
     0.98
     """
     parts = np.broadcast_arrays(*(np.asarray(x) for x in r))

@@ -51,7 +51,8 @@ def thevenin_from_source(vs, rs):
 
     Examples
     --------
-    >>> thevenin_from_source(9, 2)
+    >>> vth, rth = thevenin_from_source(9, 2)
+    >>> float(vth), float(rth)
     (9.0, 2.0)
     """
     _finite(vs=vs, rs=rs)

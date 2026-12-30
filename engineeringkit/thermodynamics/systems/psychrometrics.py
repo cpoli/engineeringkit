@@ -268,7 +268,7 @@ def adiabatic_mixing(m_a1, T1, w1, m_a2, T2, w2):
     Examples
     --------
     >>> T3, w3 = adiabatic_mixing(1.0, 305.15, 0.015, 3.0, 287.15, 0.006)
-    >>> round(T3 - 273.15, 2), round(w3, 5)
+    >>> round(float(T3) - 273.15, 2), round(float(w3), 5)
     (18.55, 0.00825)
     """
     _nonnegative(m_a1=m_a1, m_a2=m_a2, w1=w1, w2=w2)
@@ -311,7 +311,7 @@ def cooling_coil(T_in, phi_in, T_out, p=101325.0):
     Examples
     --------
     >>> w2, q, water = cooling_coil(303.15, 0.8, 287.15)
-    >>> round(w2, 5), round(q / 1e3, 1), round(water, 5)
+    >>> round(float(w2), 5), round(float(q) / 1e3, 1), round(float(water), 5)
     (0.00997, 45.3, 0.0116)
     """
     _finite(T_in=T_in, phi_in=phi_in, T_out=T_out)
@@ -365,7 +365,7 @@ def cooling_tower(m_water, T_water_in, T_water_out, T_air_in, phi_air_in, T_air_
     Examples
     --------
     >>> m_air, makeup = cooling_tower(100.0, 308.15, 295.15, 293.15, 0.6, 303.15)
-    >>> round(m_air, 1), round(makeup, 2)
+    >>> round(float(m_air), 1), round(float(makeup), 2)
     (97.6, 1.8)
     """
     _positive(m_water=m_water)

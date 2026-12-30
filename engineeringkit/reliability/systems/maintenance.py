@@ -238,7 +238,12 @@ def markov_state_probabilities(generator, initial, t):
         raise ValueError("initial probabilities must sum to one")
     _nonnegative(t=t)
     times = np.atleast_1d(np.asarray(t, dtype=float))
-    p = np.array([p0 @ linalg.expm(Q * ti) for ti in times])
+    n = p0.size
+    if n == 2:
+        # Older SciPy (1.10, 1.11) overflows to nan on 2x2 matrices at long
+        # times; an empty, unreachable third state avoids it.
+        Q, p0 = np.pad(Q, (0, 1)), np.append(p0, 0.0)
+    p = np.array([p0 @ linalg.expm(Q * ti) for ti in times])[:, :n]
     return p[0] if np.ndim(t) == 0 else p
 
 

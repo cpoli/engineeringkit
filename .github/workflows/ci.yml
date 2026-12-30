@@ -92,6 +92,9 @@ jobs:
         run: |
           echo "## Coverage" >> "$GITHUB_STEP_SUMMARY"
           coverage report --format=markdown >> "$GITHUB_STEP_SUMMARY"
+      # The examples in the docstrings; Windows runs only the tests.
+      - if: matrix.os != 'windows-latest'
+        run: python -m pytest -p docs.affected_tests --affected=.affected/doctest.json -q -n auto --dist worksteal --doctest-modules engineeringkit --ignore-glob="*/tests/*"
       # Also after a failure: the failed tests are not in the record, so they run again.
       - uses: actions/cache/save@v5
         if: always() && matrix.os == 'ubuntu-latest'
@@ -126,6 +129,7 @@ jobs:
           "pyparsing==3.0.*"
       - run: pip list
       - run: pytest -q -n auto --dist worksteal
+      - run: pytest -q -n auto --dist worksteal --doctest-modules engineeringkit --ignore-glob="*/tests/*"
 
   typecheck:
     name: Type check (mypy)

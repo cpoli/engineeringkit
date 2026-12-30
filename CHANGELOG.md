@@ -5,6 +5,9 @@ section, so keep that heading format.
 
 ## [Unreleased]
 
+- `markov_state_probabilities` no longer returns `nan` for a two-state system at long
+  times with SciPy 1.10 or 1.11.
+- CI runs the examples in the docstrings, and the 11 that failed are fixed.
 - Building the documentation runs only the new gallery examples and those that ran code
   changed since; the other plots are reused.
 - CI runs only the tests affected by a push or pull request (`docs/affected_tests.py`),

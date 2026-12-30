@@ -765,7 +765,7 @@ def poisson_failures_probability(k, lam, total_time):
 
     Examples
     --------
-    >>> round(poisson_failures_probability(0, 1.0, 1.0), 4)
+    >>> round(float(poisson_failures_probability(0, 1.0, 1.0)), 4)
     0.3679
     """
     _finite(k=k, lam=lam, total_time=total_time)

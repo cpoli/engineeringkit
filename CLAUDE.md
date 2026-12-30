@@ -30,6 +30,9 @@ MPLBACKEND=Agg python -m pytest -p docs.affected_tests --affected=.affected/unit
 MPLBACKEND=Agg python -m pytest engineeringkit/structural_engineering/tests/test_structural.py
 MPLBACKEND=Agg python -m pytest engineeringkit/structural_engineering/tests/test_structural.py -k test_name
 
+# docstring examples (every subpackage's doctests)
+MPLBACKEND=Agg python -m pytest -n auto --dist worksteal --doctest-modules engineeringkit --ignore-glob="*/tests/*"
+
 # coverage (CI enforces fail_under=100 on production statements)
 MPLBACKEND=Agg python -m pytest -n auto --dist worksteal --cov=engineeringkit --cov-report=term-missing
 
