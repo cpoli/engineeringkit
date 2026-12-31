@@ -221,8 +221,10 @@ built the same way:
 
 - [blockchainkit](https://github.com/cpoli/blockchainkit) -- cryptography, consensus and blockchain systems
 - [chemistrykit](https://github.com/cpoli/chemistrykit) -- computational chemistry
+- [cybersecuritykit](https://github.com/cpoli/cybersecuritykit) -- cybersecurity
 - [earthsciencekit](https://github.com/cpoli/earthsciencekit) -- Earth-system science
 - [financialkit](https://github.com/cpoli/financialkit) -- quantitative finance
+- [generativeaikit](https://github.com/cpoli/generativeaikit) -- language models and generative AI
 - [mathematicskit](https://github.com/cpoli/mathematicskit) -- computational mathematics
 - [physicskit](https://github.com/cpoli/physicskit) -- computational physics
 - [tbkit](https://github.com/cpoli/tbkit) -- tight-binding models, band topology and quantum transport
