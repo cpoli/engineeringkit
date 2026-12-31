@@ -1,6 +1,6 @@
 # Contributing
 
-Install `pip install -e .[dev]`, add analytical/benchmark tests with every model, run `pytest` and `ruff check .`. Public APIs use SI units and NumPy-style documentation.
+Install `pip install -e ".[dev]"`, add analytical/benchmark tests with every model, run `pytest` and `ruff check .`. Public APIs use SI units and NumPy-style documentation.
 
 ## Type checking
 
