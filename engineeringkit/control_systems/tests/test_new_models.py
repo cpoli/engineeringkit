@@ -110,7 +110,8 @@ def test_lead_compensator_peaks_at_its_frequency(phi):
 def test_lag_and_lead_lag_compensators_have_unit_dc_gain():
     C = c.lag_compensator(8.0, 0.2)
     assert c.dc_gain(C) == 1 and np.isclose(C.num[0] / C.den[0], 1 / 8)
-    np.testing.assert_allclose(c.zeros(C), [-0.2]) and np.testing.assert_allclose(c.poles(C), [-0.025])
+    np.testing.assert_allclose(c.zeros(C), [-0.2])
+    np.testing.assert_allclose(c.poles(C), [-0.025])
     CL = c.lead_lag_compensator(40.0, 2.0, 8.0, 0.2)
     w = np.array([0.05, 2.0, 50.0])
     np.testing.assert_allclose(_response(CL, w), _response(c.lead_compensator(40.0, 2.0), w) * _response(C, w))

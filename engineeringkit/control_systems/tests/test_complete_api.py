@@ -115,6 +115,7 @@ def test_feedback_dc_gain_pid_and_model_conversion_errors():
     with pytest.raises(ValueError):
         c.ziegler_nichols(8, 4, controller="PD")
     num, den = c.num_den(c.state_space([[-2]], [[2]], [[1]], [[0]]))
-    np.testing.assert_allclose(num, [2]) and np.testing.assert_allclose(den, [1, 2])
+    np.testing.assert_allclose(num, [2])
+    np.testing.assert_allclose(den, [1, 2])
     with pytest.raises(ValueError, match="single-input"):
         c.num_den(c.state_space(-np.eye(2), np.eye(2), np.eye(2), np.zeros((2, 2))))
