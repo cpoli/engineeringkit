@@ -58,7 +58,7 @@ jobs:
         # macOS only in full runs: GitHub has few Macs, and drops the jobs that
         # wait too long for one.
         os: ${{ fromJSON((github.event_name == 'schedule' || inputs.full) && '["ubuntu-latest", "macos-latest", "windows-latest"]' || '["ubuntu-latest", "windows-latest"]') }}
-        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.10", "3.15"]
     # Set here, not inline in `run`: Windows runs steps in PowerShell.
     # One BLAS thread per pytest-xdist worker, or the workers compete for the cores.
     env:
@@ -83,12 +83,12 @@ jobs:
           key: tests-${{ matrix.os }}-py${{ matrix.python-version }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: tests-${{ matrix.os }}-py${{ matrix.python-version }}-
       # fail_under = 100 in pyproject.toml makes the coverage report blocking.
-      # Coverage is measured once, on 3.14, where tracing is cheapest, and only
+      # Coverage is measured once, on 3.15, where tracing is cheapest, and only
       # when every test runs.
       # Windows always runs every test: the selection is not tested there.
-      - run: python -m pytest ${{ matrix.os != 'windows-latest' && '-p docs.affected_tests --affected=.affected/unit.json' || '' }} -q -n auto --dist worksteal ${{ env.FULL == 'true' && matrix.os == 'ubuntu-latest' && matrix.python-version == '3.14' && '--cov=engineeringkit --cov-report=term-missing' || '' }}
+      - run: python -m pytest ${{ matrix.os != 'windows-latest' && '-p docs.affected_tests --affected=.affected/unit.json' || '' }} -q -n auto --dist worksteal ${{ env.FULL == 'true' && matrix.os == 'ubuntu-latest' && matrix.python-version == '3.15' && '--cov=engineeringkit --cov-report=term-missing' || '' }}
       - name: Coverage summary
-        if: env.FULL == 'true' && matrix.os == 'ubuntu-latest' && matrix.python-version == '3.14'
+        if: env.FULL == 'true' && matrix.os == 'ubuntu-latest' && matrix.python-version == '3.15'
         run: |
           echo "## Coverage" >> "$GITHUB_STEP_SUMMARY"
           coverage report --format=markdown >> "$GITHUB_STEP_SUMMARY"

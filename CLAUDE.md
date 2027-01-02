@@ -48,7 +48,7 @@ make -C docs html
 python -m build
 ```
 
-CI (`.github/workflows/ci.yml`) runs all of the above across Python 3.10-3.14; treat it as the
+CI (`.github/workflows/ci.yml`) runs all of the above across Python 3.10 and 3.15; treat it as the
 authoritative gate before considering a change done. A push or PR runs only the affected tests
 (`docs/affected_tests.py`) on Linux and every test on Windows; the full suite, with coverage
 and on macOS too, runs nightly and before a release.
