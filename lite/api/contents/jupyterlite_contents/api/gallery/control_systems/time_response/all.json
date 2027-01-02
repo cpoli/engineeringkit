@@ -2,11 +2,11 @@
   "content": [
     {
       "content": null,
-      "created": "2027-01-02T06:03:33.930732Z",
+      "created": "2027-01-02T06:48:27.955091Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T06:03:30.623451Z",
+      "last_modified": "2027-01-02T06:48:24.993254Z",
       "mimetype": null,
       "name": "plot_01_hazen_servomechanism.ipynb",
       "path": "jupyterlite_contents/api/gallery/control_systems/time_response/plot_01_hazen_servomechanism.ipynb",
@@ -16,11 +16,11 @@
     },
     {
       "content": null,
-      "created": "2027-01-02T06:03:33.930974Z",
+      "created": "2027-01-02T06:48:27.955315Z",
       "format": null,
       "hash": null,
       "hash_algorithm": null,
-      "last_modified": "2027-01-02T06:03:30.623672Z",
+      "last_modified": "2027-01-02T06:48:24.993449Z",
       "mimetype": null,
       "name": "plot_02_smith_predictor.ipynb",
       "path": "jupyterlite_contents/api/gallery/control_systems/time_response/plot_02_smith_predictor.ipynb",
@@ -29,11 +29,11 @@
       "writable": true
     }
   ],
-  "created": "2027-01-02T06:03:33.930974Z",
+  "created": "2027-01-02T06:48:27.955315Z",
   "format": "json",
   "hash": null,
   "hash_algorithm": null,
-  "last_modified": "2027-01-02T06:03:33.930974Z",
+  "last_modified": "2027-01-02T06:48:27.955315Z",
   "mimetype": null,
   "name": "time_response",
   "path": "jupyterlite_contents/api/gallery/control_systems/time_response",
